@@ -30,7 +30,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "viem": "2.46.3",
+    "viem": "2.58.10",
     "zod": "3.25.76"
   },
   "engines": {
